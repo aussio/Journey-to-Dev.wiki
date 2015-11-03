@@ -1,4 +1,25 @@
-## Primitive types
+## Contents
+- [ ] [Primitive Types](#primitive-types)
+- [ ] [Composite Types](#composite-types)
+- [ ] [Abstract Data Types](#abstract-data-types)
+    - [ ] [Container](#container)
+    - [ ] [List](#list)
+    - [ ] [Linked List](#linked-list)
+    - [ ] [Multimap](#multimap)
+    - [ ] [Set](#set)
+    - [ ] [Multiset](#ultiset)
+    - [ ] [Stack](#stack)
+    - [ ] [Queue](#queue)
+    - [ ] [Double-Ended Queue](#double-ended-queue)
+    - [ ] [Priority Queue](#priority-queue)
+    - [ ] [Tree](#tree)
+    - [ ] [Graph](#graph)
+    - [ ] [Heap](#heap)
+    - [ ] [Hash Table](hash-table)
+    - [ ] [Binary Search Tree](#binary-search-tree)
+    - [ ] [Bloom Filter](bloom-filter)
+
+## Primitive Types
 - Boolean, true or false
 - Character
 - Floating-point, single-precision real number values
@@ -6,25 +27,25 @@
 - Integer, integral or fixed-precision values
 - Enumerated type, a small set of uniquely named values
 
-## Composite types
+## Composite Types
 - Array
 - Record (also called tuple or struct)
 - Union
 - Tagged union (also called variant, variant record, discriminated union, or disjoint union)
 
 ## Abstract data types
-- Container
-- List
-- Linked List
-- Multimap
-- Set
-- Multiset
-- Stack
-- Queue
-- Double-ended queue
-- Priority queue
-- Tree
-- Graph
+### Container
+### List
+### Linked List
+### Multimap
+### Set
+### Multiset
+### Stack
+### Queue
+### Double-ended queue
+### Priority queue
+### Tree
+### Graph
 
 ### Heap
 **Definition:**
@@ -54,7 +75,7 @@ A Heap is a very quick way of performing repeated minimum (or maximum) computati
 
 For example, in performing a HeapSort, you take a list of values, place them into a Heap, pop out the minimum value into an output array n times, and you have as a result a sorted array.
 
-### Hash Tables
+### Hash Table
 **Definition:** 
 A Hash Table is an array where your indexes are the keys of the array, allowing you to maintain a set of stuff and access the values based upon the keys in constant time.
 
@@ -132,7 +153,7 @@ The main use for a Binary Search Tree is when you want a more *dynamic* sorted a
  
 Keeping this pattern true isn't too hard with a small, dynmic data set, but as more and more data pieces are added/removed, restructuring (or "rotating") will need to be performed to keep the tree perfectly balanced.
 
-### Bloom Filters:
+### Bloom Filter
 **Definition:**
 A Bloom Filter is very analogous to a Hash Table, except that it takes up considerably less space, yet has a small chance of a false-positive lookup. That is, that is can think an entry is within the Bloom Filter that has actually never been added.
 

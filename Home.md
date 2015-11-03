@@ -2,16 +2,16 @@ Welcome! This wiki serves as a compilation of my notes as I make my way towards 
 
 ### Main Goals:
 - Understand many of the time-proven, well-working general programming constructs.
-  - [ ] Solid Principles
-  - [ ] GoF Design Patterns
+  - [ ] [[Solid Principles|Solid Principles]]
+  - [ ] [[GoF Design Patterns|OOP Design Patterns]]
   
 - Understand more of the science behind the art.
-  - [ ] Main Data Structures
-  - [ ] Classic Algorithms
+  - [ ] [[Main Data Structures|Data Structures]]
+  - [ ] [[Classic Algorithms|Algorithms]]
   
 - Walk like a Developer, Talk like a Developer.
   - [ ] Core PHP Syntax
   - [ ] Core Python Syntax
   - [ ] Core SQL Syntax
-  - [ ] Git, Vagrant, Jenkins, and Deploys (including Ansible)
-  - [ ] Agile, Test-Driven, Behaviour-Driven, and Continuous Integration & Deployment
+  - [ ] [[Git, Vagrant, and Jenkins|Developer Tools]]
+  - [ ] [[Agile, Test-Driven, Behaviour-Driven, and Continuous Integration & Deployment|Processes]]
