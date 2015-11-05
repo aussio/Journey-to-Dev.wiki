@@ -8,6 +8,8 @@ I watched another really good talk here going over how Python treats pointers in
 
 I'll fill out my notes here with the highlights of that talk.
 
+### VirtualEnv
+
 ### Generators
 
 ### Decorators
