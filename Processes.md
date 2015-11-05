@@ -5,16 +5,14 @@
 ## Agile Development
 https://www.atlassian.com/agile/teams
 
-### Scrum
+#### Scrum
 https://www.atlassian.com/agile/scrum
 
-### Kanban
+#### Kanban
 https://www.atlassian.com/agile/kanban
 
 ## Continuous Integration
 
 ## Continuous Deployment
 
-## Strangler (Soapbox)
- 
-@Other..
+## Strangler

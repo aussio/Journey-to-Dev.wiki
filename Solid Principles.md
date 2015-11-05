@@ -1,11 +1,11 @@
 ## Single Responsibility
-   - A Class should only have a single responsibility. More intently, a given Class should only have on potential vector for change. 
+   - A Class should only have a single responsibility. More intently, a given Class should only have one potential vector for change. 
 
 ## Open/Closed
-   - Software entities should be open for extension, but closed for modification. The goal should be that your source code need not be changed to allow for the addition of new features, but rather built from without changing the original.
+   - Software entities should be open for extension, but closed for modification. The goal should be that your source code need not be changed to allow for the addition of new features, but rather be able to be built onto without changing the original.
 
 ## Liskov Subsititution
-   - If an object 'S' is a subtype of another object 'T', then any objects of type 'T' should be able to be replaced with objects of type 'S'.
+   - If an object 'S' is a subtype of another object 'T', then any objects of type 'T' should be able to be replaced with objects of type 'S'. Duck typing!
 
 ## Interface Segregation
    - Many client-specific interfaces are better than one general-purpose interface, allowing for no client to need to depend on methods that it does not use. Smaller, more specific interfaces allow for a client to need to only know about methods that are of interest to them.

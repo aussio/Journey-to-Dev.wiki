@@ -1,14 +1,17 @@
-## Git
- - Diff/Patch
- 
-## Develop -> Master / Deploys workflow
-   - API before nas2 and stuff?
-   - Common team/deploy strategies
-   
-## Debian Packages
+### Symfony Dependency Injection
+http://symfony.com/doc/current/components/dependency_injection/introduction.html
 
-## Vagrant
-## Jenkins
-## Ansible
+### Paver
+http://paver.github.io/paver/
+
+### Vagrant
+ - Vagrantfiles and How Vagrants are Built
+ - Relationship between the Host Machine and the Vagrants
+ - Scripting your Vagrants
  
-@Other..
+### Jenkins
+
+### Debian Packages
+
+### Ansible
+ 

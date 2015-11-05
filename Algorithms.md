@@ -1,6 +1,9 @@
 ## Contents
 - [ ] [Algorithm Efficiency](#algorithm-efficiency)
 - [ ] [Search Algorithms](#search-algorithms)
+    - [ ] [Binary Search](#binary-search)
+    - [ ] [Linear Search](#linear-search)
+    - [ ] [Breadth-first Search](#breadth-first-search)
 - [ ] [sorting Algorithms](#sorting-algorithms)
     - [ ] [Selection sort](#selection-sort)
     - [ ] [Insertion sort](#insertion-sort)
@@ -15,7 +18,7 @@
 
 ## *Search Algorithms*
 #### Binary Search
-#### Binary Search
+#### Linear Search
 #### Breadth-first Search
 
 ## *sorting Algorithms*
