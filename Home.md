@@ -8,7 +8,7 @@ Below is effectively a table of contents, although you can find the full list of
   - [ ] [[GoF Design Patterns|OOP Design Patterns]]
   
 - Understand more of the science behind the art.
-  - [ ] [[Main Data Structures|Data Structures]]
+  - [ ] [[Data Structures|Data Structures]]
   - [ ] [[Classic Algorithms|Algorithms]]
   
 - Walk like a Developer, Talk like a Developer.

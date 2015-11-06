@@ -4,6 +4,7 @@
     - [ ] [Binary Search](#binary-search)
     - [ ] [Linear Search](#linear-search)
     - [ ] [Breadth-first Search](#breadth-first-search)
+    - [x] [Depth-first Search](#depth-first-search)
 - [ ] [sorting Algorithms](#sorting-algorithms)
     - [ ] [Selection sort](#selection-sort)
     - [ ] [Insertion sort](#insertion-sort)
@@ -20,6 +21,20 @@
 #### Binary Search
 #### Linear Search
 #### Breadth-first Search
+A breadth-first search is a style of searching where you check every child node at the same level for your intended value before moving onto the next level of child nodes.
+
+Taking the example graph below, the breadth-first search would traverse the nodes in order 1 through 12:
+
+![](images/390px-Breadth-first-tree.png)
+
+#### Depth-first Search
+A depth-first search is sort of the inverse of a breadth-first search. With depth-first, you take each child branch as far as you can down the tree, then backtrack up to the last-visited parent node after reaching the end of the given branch.
+
+Again, taking the example graph below, the breadth-first search would traverse the nodes in order 1 through 12:
+
+![](images/Depth-first-tree.png)
+
+My [leap frog](https://github.com/aussio/Journey-to-Dev/blob/master/array-leap-frog.py#L3-L35) code is a solid example of Deptch-first traversal at play. For each "next move" in the traversal through the array, I check if I've met my "win" conditions, and if not, I keep searching through all of my valid "next moves". If I come upon a "win" condition before I run out of moves, then the function returns True. Otherwise, I'll have traversed all possible avenues and found that I need to return False.
 
 ## *sorting Algorithms*
 #### Selection Sort
