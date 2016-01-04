@@ -2,6 +2,13 @@
 - [ ] Unit Tests
 - [ ] Functional Tests
 - [ ] Integration Tests
+
+## What are Tests?
+"Tests" are bits of code whose entire job is to verify that your other bits of code are behaving as they should. When you write code to accomplish a certain task, tests import that code, run it, and verify that the results are correct compared to what known-correct results should be.
+
+ 
+## *Why* Test?
+
  
 ## *What* Should I Test and *How Much*?
 
@@ -14,7 +21,7 @@ These are interesting questions because the larger your tests are, the more assu
 
 #### Testing Plans (*When* Do I Test?)
 
-Some of this section will probabaly be answered along with the sections about [[Jenkins|Developer Tools]] and [[Continuous Integration|Processes]], but what does it look like to automatically run tests in the quickest, most-productive, and most efficient way possible? Is there concurrency envolved as well?
+Some of this section will probably be answered along with the sections about [[Jenkins|Developer Tools]] and [[Continuous Integration|Processes]], but what does it look like to automatically run tests in the quickest, most-productive, and most efficient way possible? Is there concurrency involved as well?
 
 - [ ] When are which tests run?
 
