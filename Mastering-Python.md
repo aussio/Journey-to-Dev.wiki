@@ -59,19 +59,7 @@ If Python is going to become my main tool (which I fancy it being such), then I 
 - [ ] 6. Text Processing Services
 - [ ] 7. Binary Data Services
 - [ ] 8. Data Types
-  - [ ] 8.1. datetime — Basic date and time types
-  - [ ] 8.2. calendar — General calendar-related functions
   - [x] 8.3. collections — High-performance Container datatypes
-  - [ ] 8.4. collections.abc — Abstract Base Classes for Containers
-  - [ ] 8.5. heapq — Heap queue algorithm
-  - [ ] 8.6. bisect — Array bisection algorithm
-  - [ ] 8.7. array — Efficient arrays of numeric values
-  - [ ] 8.8. weakref — Weak references
-  - [ ] 8.9. types — Dynamic type creation and names for built-in types
-  - [ ] 8.10. copy — Shallow and deep copy operations
-  - [ ] 8.11. pprint — Data pretty printer
-  - [ ] 8.12. reprlib — Alternate repr() implementation
-  - [ ] 8.13. enum — Support for enumerations
 - [ ] 9. Numeric and Mathematical Modules
 - [ ] 10. Functional Programming Modules
 - [ ] 11. File and Directory Access
@@ -80,6 +68,7 @@ If Python is going to become my main tool (which I fancy it being such), then I 
 - [ ] 14. File Formats
 - [ ] 15. Cryptographic Services
 - [ ] 16. Generic Operating System Services
+    - [x] 16.4. argparse - Generates command-line options
 - [ ] 17. Concurrent Execution
 - [ ] 18. Interprocess Communication and Networking
 - [ ] 19. Internet Data Handling
@@ -142,6 +131,9 @@ If Python is going to become my main tool (which I fancy it being such), then I 
   - [**defaultdict**](https://docs.python.org/2/library/collections.html#defaultdict-objects) - A dictionary that can have a default value for missing keys
     - The `defaultdict` takes a single argument within its constructor - a callable that returns a value to be the default.
     - That callable can be anything like `int`, `list`, or `string` to create an empty object of that type, or you could use `itertools.repeat()` which can supply any constant value (not just zero). There's an example of this in the docs. :)
+
+#### 16.4 argparse
+The PyMotw article really goes over all of the best parts of argparse in an easy to follow format. So see there!: https://pymotw.com/3/argparse/
 
 #### 29.8. atexit (at exit)
 PyMotw article: https://pymotw.com/3/atexit/
