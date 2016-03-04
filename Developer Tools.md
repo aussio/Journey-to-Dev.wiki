@@ -63,7 +63,7 @@ When reading random Playbooks, it seems as though Ansible variables are magicall
     - These variables' names are all prefixed with `ansible_`.
 
 ##### Variable Debugging
-To debug a what a particular variable's value is at any given time, you can add code within the playbook in question like the following:
+To debug what a particular variable's value is at any given time, you can add code within the playbook in question like the following:
 ```
 - name: Austin Debug Task
   debug: var=group_names
