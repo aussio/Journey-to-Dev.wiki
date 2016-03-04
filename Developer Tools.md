@@ -61,3 +61,15 @@ When reading random Playbooks, it seems as though Ansible variables are magicall
     - The last set of variables that Ansible automatically makes available are those it gains from its Gathering Facts step.
     - These variable are not set, but rather discovered. They are discovered by Ansible automatically from the system that Ansible is running its playbooks on.
     - These variables' names are all prefixed with `ansible_`.
+
+##### Variable Debugging
+To debug a what a particular variable's value is at any given time, you can add code within the playbook in question like the following:
+```
+- name: Austin Debug Task
+  debug: var=group_names
+  tags: austin_debug
+```
+Then on that host, run the following ansible command to run just the tags for your debug task (usually as part of the pretasks if this is added within a large playbook file):
+```
+ansible-playbook -i INVENTORY_FILE PLAYBOOK -t TAG -l HOST_TO_LIMIT_TO
+```
